@@ -1,0 +1,7 @@
+FLORÉ 0.1 — primeira versão do projeto
+Requer iPhone com iOS 17 ou posterior.
+Código SwiftUI; dados locais. Não inclui dados financeiros reais.
+
+WINDOWS: crie um repositório público no GitHub (sem dados pessoais). Extraia este ZIP e envie a pasta Flore, project.yml e .github/workflows/build.yml mantendo a estrutura. É possível usar GitHub Desktop ou Git; no envio web confirme que a pasta oculta .github foi incluída. Na aba Actions selecione Compilar Floré para iPhone > Run workflow. Se a compilação terminar com sucesso, baixe o artefato Flore-iPhone, extraia Flore.ipa, instale pelo Sideloadly seguindo a documentação oficial. Use sua conta Apple gratuita. Ative o Modo Desenvolvedor no iPhone se solicitado. Renove a assinatura a cada 7 dias; não apague o app para renovar. Faça backup antes de qualquer reinstalação.
+
+Não foi compilado nem testado em iPhone nesta entrega. Recursos: receitas/despesas, edição e exclusão, categorias, calendário, parcelas, recorrências por prazo definido, análise mensal/anual, metas, temas, bloqueio e backup JSON. Não inclui ainda contas bancárias separadas, faturas por cartão, notificações ou sincronização. O backup JSON contém dados privados; não o publique no GitHub. As recorrências geram lançamentos individuais, editáveis individualmente.
